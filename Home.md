@@ -24,3 +24,24 @@
  * Browse where the downloaded file is located and run a command `$ sudo dpkg -i __downloaded_file__`
  * Also install required packages if needed `$ sudo apt install libglib2.0-bin libglib2.0-dev-bin xdg-utils`
  * In Ubuntu installation might leave package manager in inconsistent state by not installing some dependencies this can be fixed easily with command `$ sudo apt --fix-broken install`
+
+## Build application from sources
+
+Follow steps below to build application from sources
+```
+# First install yarn if you dont have that installed
+$ sudo pacman -S yarn
+
+# Clone the repository
+$ git clone git@github.com:juhaku/loginized.git && cd loginized
+
+# Checkout spefic tag e.g 1.1.3 for building specific release or keep it at master which is latest development point
+$ git checkout <tag>
+
+# Install's the dependencies for application
+$ yarn install
+
+# Build the distribution for Arch. For Debian build just replace pacman with dep
+$ yarn electron:build --linux pacman --x64
+```
+After build has finished the build package can be found from folder `dist_electron`
