@@ -38,7 +38,7 @@ $ git clone git@github.com:juhaku/loginized.git && cd loginized
 # Checkout spefic tag e.g 1.1.3 for building specific release or keep it at master which is latest development point
 $ git checkout <tag>
 
-# Install's the dependencies for application
+# Installs the dependencies for application
 $ yarn install
 
 # Build the distribution for Arch. For Debian build just replace pacman with dep
