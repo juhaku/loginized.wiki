@@ -4,6 +4,8 @@
 
 [Desktop did not start after theme change](#desktop-did-not-start-after-theme-change)
 
+[ZSH shell does not have autocompletion for loginized-cli](#zsh-shell-does-not-have-autocompletion-for-loginized-cli)
+
 ## Loginized is not listing any of themes or theme I want
 If there is a case that the application is not listing theme you want. It is because that theme does not have __gnome-shell/gnome-shell-theme.gresource__ in it. Only compiled themes can be currently installed as login theme via Loginized.
 
@@ -34,3 +36,16 @@ If you encounter a case where desktop did not start after changing login theme. 
  * Replace the broken __/usr/share/gnome-shell/gnome-shell-theme.gresource__ with either your backup or the backup that Loginized took which is located in __/home/__user__/.config/Loginized/default/gnome-shell-theme.gresource__
      * The application name in __.config__ folder might also be lowercase. 
  * Once replaced reboot the computer and the desktop should reappear.
+
+## ZSH shell does not have autocompletion for loginized-cli
+
+Make sure that your .zshrc file contains following content. The important part of that is lognized's completion is added to fpath before compinit is autoloaded.
+
+```
+# Automatic fpath update for loginized
+fpath=(/opt/Loginized/completion $fpath)
+
+autoload -U compinit && compinit
+```
+
+Also command `$ rm -f ~/.zcompdump; compinit` might come handy if completion is not showing. This will force build zcompdump.
