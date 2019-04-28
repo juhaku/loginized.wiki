@@ -30,18 +30,22 @@
 Follow steps below to build application from sources
 ```
 # First install yarn if you dont have that installed
+# Not this is arch based distribution example to install yarn
+# in your distro the package manager might be different 
 $ sudo pacman -S yarn
 
 # Clone the repository
 $ git clone git@github.com:juhaku/loginized.git && cd loginized
 
-# Checkout spefic tag e.g 1.1.3 for building specific release or keep it at master which is latest development point
+# Checkout spefic tag e.g 1.1.3 for building specific release or
+# keep it at master which is latest development point
 $ git checkout <tag>
 
 # Installs the dependencies for application
 $ yarn install
 
 # Build the distribution for Arch. For Debian build just replace pacman with dep
+# Also for rpm based distribution use rpm instead of pacman or dep
 $ yarn electron:build --linux pacman --x64
 ```
 After build has finished the build package can be found from folder `dist_electron`
