@@ -30,7 +30,7 @@
 Follow steps below to build application from sources
 ```
 # First install yarn if you dont have that installed
-# Not this is arch based distribution example to install yarn
+# Note this is arch based distribution example to install yarn
 # in your distro the package manager might be different 
 $ sudo pacman -S yarn
 
