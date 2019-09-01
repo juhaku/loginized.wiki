@@ -15,6 +15,7 @@ To solve this issue without furhter Googling you could follow next few simple st
  * Make sure that the folder contains __gnome-shell.css__ file.
      * Browse to folder __/usr/share/themes/mytheme/gnome-shell/__
      * Run following command in terminal __`# loginized-cli compile .`__
+         * __Note the dot (.) end of command! It is necessary as it stands for folder what to compile.__
      * Now there should be 2 more files generated in the folder which are __gnome-shell-theme.gresource.xml__ and __gnome-shell-theme.gresource__
 * Tada! Now when you restart the Loginized application or even run command __`$ loginized-cli list`__ it should list the theme you just compiled to be available in application.
 
