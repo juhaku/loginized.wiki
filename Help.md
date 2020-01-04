@@ -6,6 +6,8 @@
 
 [ZSH shell does not have autocompletion for loginized-cli](#zsh-shell-does-not-have-autocompletion-for-loginized-cli)
 
+[Ubuntu users Yaru gnome-shell theme](#ubuntu-users-yaru-gnome-shell-theme)
+
 ## Loginized is not listing any of themes or theme I want
 If there is a case that the application is not listing theme you want. It is because that theme does not have __gnome-shell/gnome-shell-theme.gresource__ in it. Only compiled themes can be currently installed as login theme via Loginized.
 
@@ -50,3 +52,12 @@ autoload -U compinit && compinit
 ```
 
 Also command `$ rm -f ~/.zcompdump; compinit` might come handy if completion is not showing. This will force build zcompdump.
+
+## Ubuntu users Yaru gnome-shell theme
+
+Ubuntu packs the themes bit differently to other distros. To use the Yaru theme as login theme with loginized can be archieved quite simply. 
+```
+# loginized-cli compile /usr/share/gnome-shell/theme/Yaru
+# cp -r /usr/share/gnome-shell/theme/Yaru /usr/share/themes/Yaru/gnome-shell
+```
+With these commands you should be able to have the Yaru theme available in Loginized app. You can test this quite simply with following command `$ loginized-cli list` or by opening the Loginized app and you should see __Yaru__ option along with others that are installed on your machine. 
