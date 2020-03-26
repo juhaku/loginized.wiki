@@ -2,6 +2,7 @@
 
  * Download the vartiant suitable for arch based distros.
  * Browse where the downloaded file is located and run a command `$ sudo pacman -U __downloaded_file__`
+    * If the command fails to install because of missing package. Force installation by ignoring all dependency checks with command `$ sudo pacman -Udd __downloaded-file__`
  * Also install required packages if needed `$ sudo pacman -S glib2 xdg-utils`
 
 ## Install instructions for Fedora distribution
