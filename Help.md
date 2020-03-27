@@ -55,9 +55,11 @@ Also command `$ rm -f ~/.zcompdump; compinit` might come handy if completion is 
 
 ## Ubuntu users Yaru gnome-shell theme
 
+__Tested on Ubuntu 19.10__ Other versions might not work as expected!
+
 Ubuntu packs the themes bit differently to other distros. To use the Yaru theme as login theme with loginized can be archieved quite simply. 
 ```
-# loginized-cli compile /usr/share/gnome-shell/theme/Yaru
-# cp -r /usr/share/gnome-shell/theme/Yaru /usr/share/themes/Yaru/gnome-shell
+$ sudo loginized-cli compile /usr/share/gnome-shell/theme/Yaru
+$ sudo cp -r /usr/share/gnome-shell/theme/Yaru /usr/share/themes/Yaru/gnome-shell
 ```
 With these commands you should be able to have the Yaru theme available in Loginized app. You can test this quite simply with following command `$ loginized-cli list` or by opening the Loginized app and you should see __Yaru__ option along with others that are installed on your machine. 
