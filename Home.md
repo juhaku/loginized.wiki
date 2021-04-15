@@ -45,8 +45,8 @@ $ git checkout <tag>
 # Installs the dependencies for application
 $ yarn install
 
-# Build the distribution for Arch. For Debian build just replace pacman with dep
-# Also for rpm based distribution use rpm instead of pacman or dep
+# Build the distribution for Arch. For Debian build just replace pacman with deb
+# Also for rpm based distribution use rpm instead of pacman or deb
 $ yarn electron:build --linux pacman --x64
 ```
 After build has finished the build package can be found from folder `dist_electron`
